@@ -1,0 +1,10 @@
+# QCCC 2022 (1st QCCC), held with IPDPS 2022
+# source: https://uuudown.github.io/qccc; dblp (conf/ipps) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote Hybrid Quantum / Classical Algorithms for Machine Learning | Nathan Wiebe {Nathan Wiebe Dblpcaxgbgi}
+Methods and Results for Quantum Optimal Pulse Control on Superconducting Qubit Systems | Elisha Siddiqui Matekole {Elisha Siddiqui Matekole Dblpdcgxbaad}; Yao-Lung L. Fang {Yao-Lung L. Fang Dblpcaexafhd}; Meifeng Lin {Meifeng Lin Dblpbeixbchf}
+Locality-aware Qubit Routing for the Grid Architecture | Avah Banerjee {Avah Banerjee Dblpcffxgbjj}; Xin Liang {Xin Liang Dblpdbxhehf}; R. Tohid {R. Tohid Dblpbhexebhj}
+SQCC: Smart Quantum Circuit Cutting | Betis Baheri {Betis Baheri Dblpcgexfcbi}; Qiang Guan {Qiang Guan Dblpcaxbcff}; Shuai Xu {Shuai Xu Dblpdcxifbc}; Vipin Chaudhary {Vipin Chaudhary Dblpcxvipinchaudhary}
+Improving Variational Quantum Algorithms performance through Weighted Quantum Ensembles | Samuel Alexander Stein {Samuel Stein Dblpchexhghf}; Nathan Wiebe {Nathan Wiebe Dblpcaxgbgi}; James Ang {James Ang Dblpbgjxhjga}; Ang Li {Ang Li Dblpddxciafyg}
+Benchmarking Quantum Processor Performance through Quantum Distance Metrics Over An Algorithm Suite | Samuel A. Stein {Samuel Stein Dblpchexhghf}; Nathan Wiebe {Nathan Wiebe Dblpcaxgbgi}; James Ang {James Ang Dblpbgjxhjga}; Ang Li {Ang Li Dblpddxciafyg}
