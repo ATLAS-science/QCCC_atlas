@@ -1,0 +1,17 @@
+# One row per programme item of QCCC. Read by tools/import_items.py. edition: the year; the second edition of the same year is 2025b, the third 2025c.
+edition	kind	title	people	source
+2022	keynote	Hybrid Quantum / Classical Algorithms for Machine Learning	Nathan Wiebe#20/6168	https://uuudown.github.io/qccc
+2022	paper	Methods and Results for Quantum Optimal Pulse Control on Superconducting Qubit Systems	Elisha Siddiqui Matekole#326/1003;Yao-Lung L. Fang#204/0573;Meifeng Lin#148/1275	dblp:conf/ipps/MatekoleFL22
+2022	paper	Locality-aware Qubit Routing for the Grid Architecture	Avah Banerjee#255/6199;Xin Liang#31/7475;R. Tohid#174/4179	dblp:conf/ipps/BanerjeeLT22
+2022	paper	SQCC: Smart Quantum Circuit Cutting	Betis Baheri#264/5218;Qiang Guan#20/1255;Shuai Xu#32/8512;Vipin Chaudhary#c/VipinChaudhary	dblp:conf/ipps/BaheriGXC22
+2022	paper	Improving Variational Quantum Algorithms performance through Weighted Quantum Ensembles	Samuel Alexander Stein#274/7675;Nathan Wiebe#20/6168;James Ang#169/7960;Ang Li#33/2805-6	dblp:conf/ipps/SteinWAL22
+2022	paper	Benchmarking Quantum Processor Performance through Quantum Distance Metrics Over An Algorithm Suite	Samuel A. Stein#274/7675;Nathan Wiebe#20/6168;James Ang#169/7960;Ang Li#33/2805-6	dblp:conf/ipps/SteinWAL22a
+2026	invited	Exploring Hybrid CV-DV Quantum Computing Systems: A Computer Architect's Perspective	Huiyang Zhou#91/3111	https://qcccadmin.github.io/qccc/
+2026	paper	Real-Time Post-Decoding for Quantum Error Correction	Shipra Singh#181/0794;Narges Alavisamani#332/1225;Ramin Ayanzadeh#07/9667	https://qcccadmin.github.io/qccc/
+2026	paper	An Analysis of Speculative Window Decoders for Quantum Error Correction	Jocelyn Li#436/0864;Margaret Martonosi#m/MargaretMartonosi	https://qcccadmin.github.io/qccc/
+2026	paper	A Quantum-Classical Approach to Distributed Lattice Surgery via Heralded Punctures	Shuwen Kan#378/3889;Chenxu Liu#238/7812;Ying Mao#40/1837-1;Samuel Stein#274/7675	https://qcccadmin.github.io/qccc/
+2026	paper	Synthesizing Compound Pulse Gadgets for Hamiltonian Simulation on Trapped-Ion Platforms	Ria Patel#320/8192;Masoud Hakimi Heris#436/0228;Yuan Liu#;Frank Mueller#	https://qcccadmin.github.io/qccc/
+2026	paper	NWQRE: A Modular Quantum Resource Estimation Workflow for Fault-Tolerant Algorithms	Zhixin Song#155/8067;Meng Wang#93/6765-33;Muqing Zheng#276/7578;Samuel Stein#274/7675;Spencer H. Bryngelson#256/8565;Johannes Muelmenstaedt#;Xiangyu Li#;Ang Li#33/2805-6;Chenxu Liu#238/7812	https://qcccadmin.github.io/qccc/
+2026	paper	Diagonal-Aware SpMV and SpMSpM Kernels for GPU-Accelerated Hamiltonian Simulation	Yuchao Su#224/1890-1;Frank Mueller#	https://qcccadmin.github.io/qccc/
+2026	paper	A Catalyzed Approach to Applying Fault Tolerant T^{1/2^k} Rotations to Surface Codes	Tanner Smith#449/8583;Tamara Lehman#191/7792;Ramin Ayanzadeh#07/9667	https://qcccadmin.github.io/qccc/
+2026	paper	Toward Compact Multiqubit Gates on Trapped Ions: A Hardware-Aware Pulse Synthesis	Masoud Hakimi Heris#436/0228;Kevin J. Joven#;Yuan Liu#;Frank Mueller#	https://qcccadmin.github.io/qccc/

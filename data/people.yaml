@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:ang-li-dblpddxciafyg, dblp: "33/2805-6"}
+  - {id: name:avah-banerjee-dblpcffxgbjj, dblp: "255/6199"}
+  - {id: name:betis-baheri-dblpcgexfcbi, dblp: "264/5218"}
+  - {id: name:chenxu-liu-dblpcdixhibc, dblp: "238/7812"}
+  - {id: name:elisha-siddiqui-matekole-dblpdcgxbaad, dblp: "326/1003"}
+  - {id: name:huiyang-zhou-dblpjbxdbbb, dblp: "91/3111"}
+  - {id: name:james-ang-dblpbgjxhjga, dblp: "169/7960"}
+  - {id: name:jocelyn-li-dblpedgxaige, dblp: "436/0864"}
+  - {id: name:margaret-martonosi-dblpmxmargaretmartonosi, dblp: "m/MargaretMartonosi"}
+  - {id: name:masoud-hakimi-heris-dblpedgxacci, dblp: "436/0228"}
+  - {id: name:meifeng-lin-dblpbeixbchf, dblp: "148/1275"}
+  - {id: name:meng-wang-dblpjdxghgfydd, dblp: "93/6765-33"}
+  - {id: name:muqing-zheng-dblpchgxhfhi, dblp: "276/7578"}
+  - {id: name:narges-alavisamani-dblpddcxbccf, dblp: "332/1225"}
+  - {id: name:nathan-wiebe-dblpcaxgbgi, dblp: "20/6168"}
+  - {id: name:qiang-guan-dblpcaxbcff, dblp: "20/1255"}
+  - {id: name:r-tohid-dblpbhexebhj, dblp: "174/4179"}
+  - {id: name:ramin-ayanzadeh-dblpahxjggh, dblp: "07/9667"}
+  - {id: name:ria-patel-dblpdcaxibjc, dblp: "320/8192"}
+  - {id: name:samuel-stein-dblpchexhghf, dblp: "274/7675"}
+  - {id: name:shipra-singh-dblpbibxahje, dblp: "181/0794"}
+  - {id: name:shuai-xu-dblpdcxifbc, dblp: "32/8512"}
+  - {id: name:shuwen-kan-dblpdhixdiij, dblp: "378/3889"}
+  - {id: name:spencer-h-bryngelson-dblpcfgxifgf, dblp: "256/8565"}
+  - {id: name:tamara-lehman-dblpbjbxhhjc, dblp: "191/7792"}
+  - {id: name:tanner-smith-dblpeejxifid, dblp: "449/8583"}
+  - {id: name:vipin-chaudhary-dblpcxvipinchaudhary, dblp: "c/VipinChaudhary"}
+  - {id: name:xin-liang-dblpdbxhehf, dblp: "31/7475"}
+  - {id: name:yao-lung-l-fang-dblpcaexafhd, dblp: "204/0573"}
+  - {id: name:ying-mao-dblpeaxbidhyb, dblp: "40/1837-1"}
+  - {id: name:yuchao-su-dblpccexbijayb, dblp: "224/1890-1"}
+  - {id: name:zhixin-song-dblpbffxiagh, dblp: "155/8067"}

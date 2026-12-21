@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,programme
+1,2022,keynote,Hybrid Quantum / Classical Algorithms for Machine Learning,Nathan Wiebe,,qccc2022.txt
+1,2022,paper,Methods and Results for Quantum Optimal Pulse Control on Superconducting Qubit Systems,Elisha Siddiqui Matekole; Yao-Lung L. Fang; Meifeng Lin,,qccc2022.txt
+1,2022,paper,Locality-aware Qubit Routing for the Grid Architecture,Avah Banerjee; Xin Liang; R. Tohid,,qccc2022.txt
+1,2022,paper,SQCC: Smart Quantum Circuit Cutting,Betis Baheri; Qiang Guan; Shuai Xu; Vipin Chaudhary,,qccc2022.txt
+1,2022,paper,Improving Variational Quantum Algorithms performance through Weighted Quantum Ensembles,Samuel Stein; Nathan Wiebe; James Ang; Ang Li,,qccc2022.txt
+1,2022,paper,Benchmarking Quantum Processor Performance through Quantum Distance Metrics Over An Algorithm Suite,Samuel Stein; Nathan Wiebe; James Ang; Ang Li,,qccc2022.txt
+4,2026,invited,Exploring Hybrid CV-DV Quantum Computing Systems: A Computer Architect's Perspective,Huiyang Zhou,,qccc2026.txt
+4,2026,paper,Real-Time Post-Decoding for Quantum Error Correction,Shipra Singh; Narges Alavisamani; Ramin Ayanzadeh,,qccc2026.txt
+4,2026,paper,An Analysis of Speculative Window Decoders for Quantum Error Correction,Jocelyn Li; Margaret Martonosi,,qccc2026.txt
+4,2026,paper,A Quantum-Classical Approach to Distributed Lattice Surgery via Heralded Punctures,Shuwen Kan; Chenxu Liu; Ying Mao; Samuel Stein,,qccc2026.txt
+4,2026,paper,Synthesizing Compound Pulse Gadgets for Hamiltonian Simulation on Trapped-Ion Platforms,Ria Patel; Masoud Hakimi Heris; Yuan Liu; Frank Mueller,,qccc2026.txt
+4,2026,paper,NWQRE: A Modular Quantum Resource Estimation Workflow for Fault-Tolerant Algorithms,Zhixin Song; Meng Wang; Muqing Zheng; Samuel Stein; Spencer H. Bryngelson; Johannes Muelmenstaedt; Xiangyu Li; Ang Li; Chenxu Liu,,qccc2026.txt
+4,2026,paper,Diagonal-Aware SpMV and SpMSpM Kernels for GPU-Accelerated Hamiltonian Simulation,Yuchao Su; Frank Mueller,,qccc2026.txt
+4,2026,paper,A Catalyzed Approach to Applying Fault Tolerant T^{1/2^k} Rotations to Surface Codes,Tanner Smith; Tamara Lehman; Ramin Ayanzadeh,,qccc2026.txt
+4,2026,paper,Toward Compact Multiqubit Gates on Trapped Ions: A Hardware-Aware Pulse Synthesis,Masoud Hakimi Heris; Kevin J. Joven; Yuan Liu; Frank Mueller,,qccc2026.txt

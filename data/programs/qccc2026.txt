@@ -1,0 +1,13 @@
+# QCCC 2026 (5th QCCC), held with ISCA 2026
+# source: https://qcccadmin.github.io/qccc/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@invited Exploring Hybrid CV-DV Quantum Computing Systems: A Computer Architect's Perspective | Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}
+Real-Time Post-Decoding for Quantum Error Correction | Shipra Singh {Shipra Singh Dblpbibxahje}; Narges Alavisamani {Narges Alavisamani Dblpddcxbccf}; Ramin Ayanzadeh {Ramin Ayanzadeh Dblpahxjggh}
+An Analysis of Speculative Window Decoders for Quantum Error Correction | Jocelyn Li {Jocelyn Li Dblpedgxaige}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}
+A Quantum-Classical Approach to Distributed Lattice Surgery via Heralded Punctures | Shuwen Kan {Shuwen Kan Dblpdhixdiij}; Chenxu Liu {Chenxu Liu Dblpcdixhibc}; Ying Mao {Ying Mao Dblpeaxbidhyb}; Samuel Stein {Samuel Stein Dblpchexhghf}
+Synthesizing Compound Pulse Gadgets for Hamiltonian Simulation on Trapped-Ion Platforms | Ria Patel {Ria Patel Dblpdcaxibjc}; Masoud Hakimi Heris {Masoud Hakimi Heris Dblpedgxacci}; Yuan Liu; Frank Mueller
+NWQRE: A Modular Quantum Resource Estimation Workflow for Fault-Tolerant Algorithms | Zhixin Song {Zhixin Song Dblpbffxiagh}; Meng Wang {Meng Wang Dblpjdxghgfydd}; Muqing Zheng {Muqing Zheng Dblpchgxhfhi}; Samuel Stein {Samuel Stein Dblpchexhghf}; Spencer H. Bryngelson {Spencer H. Bryngelson Dblpcfgxifgf}; Johannes Muelmenstaedt; Xiangyu Li; Ang Li {Ang Li Dblpddxciafyg}; Chenxu Liu {Chenxu Liu Dblpcdixhibc}
+Diagonal-Aware SpMV and SpMSpM Kernels for GPU-Accelerated Hamiltonian Simulation | Yuchao Su {Yuchao Su Dblpccexbijayb}; Frank Mueller
+A Catalyzed Approach to Applying Fault Tolerant T^{1/2^k} Rotations to Surface Codes | Tanner Smith {Tanner Smith Dblpeejxifid}; Tamara Lehman {Tamara Lehman Dblpbjbxhhjc}; Ramin Ayanzadeh {Ramin Ayanzadeh Dblpahxjggh}
+Toward Compact Multiqubit Gates on Trapped Ions: A Hardware-Aware Pulse Synthesis | Masoud Hakimi Heris {Masoud Hakimi Heris Dblpedgxacci}; Kevin J. Joven; Yuan Liu; Frank Mueller
