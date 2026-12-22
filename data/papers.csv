@@ -5,21 +5,28 @@ edition,year,kind,title,people,session,track,programme
 1,2022,paper,SQCC: Smart Quantum Circuit Cutting,Betis Baheri; Qiang Guan; Shuai Xu; Vipin Chaudhary,,,qccc2022.txt
 1,2022,paper,Improving Variational Quantum Algorithms performance through Weighted Quantum Ensembles,Samuel Stein; Nathan Wiebe; James Ang; Ang Li,,,qccc2022.txt
 1,2022,paper,Benchmarking Quantum Processor Performance through Quantum Distance Metrics Over An Algorithm Suite,Samuel Stein; Nathan Wiebe; James Ang; Ang Li,,,qccc2022.txt
-2,2024,keynote,Quantum-centric Supercomputing,Vincent R. Pascuzzi,,,qccc2024.txt
-2,2024,paper,Hybrid Quantum Solvers in Production: how to succeed in the NISQ era?,Eneko Osaba; Esther Villar-Rodriguez; Aitor Gomez-Tejedor; Izaskun Oregi,,,qccc2024.txt
-2,2024,paper,Analysis of Reconfigurable Networked Microgrids QAOA under Realistic Noise,Betis Baheri; Bo Fang; Ang Li; Yan Li; Qiang Guan,,,qccc2024.txt
-2,2024,paper,Noise-Aware Distributed Quantum Approximate Optimization Algorithm on Near-term Quantum Hardware,Kuan-Cheng Chen; Chen-Yu Liu; Xiaotian Xu,,,qccc2024.txt
-2,2024,invited,Invited talk,Shigeru Yamashita,,,qccc2024.txt
-2,2024,paper,Parallel Quantum Local Search via Evolutionary Mechanism,Chen-Yu Liu; Kuan-Cheng Chen,,,qccc2024.txt
-2,2024,paper,Random Qubit Measurement to Optimize Variational Quantum Circuit Compilation Technique,Priyabrata Senapati; Vinooth Rao Kulkarni; Cheng Chang Lu; Shuai Xu; Qiang Guan; Vipin Chaudhary,,,qccc2024.txt
-2,2024,paper,ZOE: Memory Efficient High-performance Quantum Phase Estimation on GPUs,Boyuan Zhang; Fanjiang Ye; Bo Fang; Christopher Kang; Ang Li; Dingwen Tao,,,qccc2024.txt
-2,2024,paper,Approaches to Simultaneously Solving Variational Quantum Eigensolver Problems,Adam Hutchings; Eric Yarnot; Xinpeng Li; Qiang Guan; Ning Xie; Shuai Xu; Vipin Chaudhary,,,qccc2024.txt
-4,2026,invited,Exploring Hybrid CV-DV Quantum Computing Systems: A Computer Architect's Perspective,Huiyang Zhou,,,qccc2026.txt
-4,2026,paper,Real-Time Post-Decoding for Quantum Error Correction,Shipra Singh; Narges Alavisamani; Ramin Ayanzadeh,,,qccc2026.txt
-4,2026,paper,An Analysis of Speculative Window Decoders for Quantum Error Correction,Jocelyn Li; Margaret Martonosi,,,qccc2026.txt
-4,2026,paper,A Quantum-Classical Approach to Distributed Lattice Surgery via Heralded Punctures,Shuwen Kan; Chenxu Liu; Ying Mao; Samuel Stein,,,qccc2026.txt
-4,2026,paper,Synthesizing Compound Pulse Gadgets for Hamiltonian Simulation on Trapped-Ion Platforms,Ria Patel; Masoud Hakimi Heris; Yuan Liu; Frank Mueller,,,qccc2026.txt
-4,2026,paper,NWQRE: A Modular Quantum Resource Estimation Workflow for Fault-Tolerant Algorithms,Zhixin Song; Meng Wang; Muqing Zheng; Samuel Stein; Spencer H. Bryngelson; Johannes Muelmenstaedt; Xiangyu Li; Ang Li; Chenxu Liu,,,qccc2026.txt
-4,2026,paper,Diagonal-Aware SpMV and SpMSpM Kernels for GPU-Accelerated Hamiltonian Simulation,Yuchao Su; Frank Mueller,,,qccc2026.txt
-4,2026,paper,A Catalyzed Approach to Applying Fault Tolerant T^{1/2^k} Rotations to Surface Codes,Tanner Smith; Tamara Lehman; Ramin Ayanzadeh,,,qccc2026.txt
-4,2026,paper,Toward Compact Multiqubit Gates on Trapped Ions: A Hardware-Aware Pulse Synthesis,Masoud Hakimi Heris; Kevin J. Joven; Yuan Liu; Frank Mueller,,,qccc2026.txt
+2,2023,paper,Efficient QAOA Optimization using Directed Restarts and Graph Lookup,Meng Wang; Bo Fang; Ang Li; Prashant J. Nair,,,qccc2023.txt
+2,2023,paper,Quantum Noise Mitigation: Introducing the Robust Quantum Circuit Scheduler for Enhanced Fidelity and Throughput,Betis Baheri; Vipin Chaudhary; Ang Li; Shuai Xu; Bo Fang; Qiang Guan,,,qccc2023.txt
+2,2023,paper,Quantum Reinforcement Learning for Quantum Architecture Search,Samuel Yen-Chi Chen,,,qccc2023.txt
+2,2023,paper,Advancing Comprehension of Quantum Application Outputs: A Visualization Technique,Priyabrata Senapati; Tushar M. Athawale; David Pugmire; Qiang Guan,,,qccc2023.txt
+2,2023,paper,Pulse-Level Variational Quantum Algorithms for Molecular Energy Calculations using Quanlse,Ethan H. Hansen; Xinpeng Li; Daniel T. Chen; Vinooth Rao Kulkarni; Vipin Chaudhary; Qiang Guan; Ji Liu; Shuai Xu,,,qccc2023.txt
+2,2023,paper,HQ-Sim: High-performance State Vector Simulation of Quantum Circuits on Heterogeneous HPC Systems,Boyuan Zhang; Bo Fang; Qiang Guan; Ang Li; Dingwen Tao,,,qccc2023.txt
+2,2023,paper,Robust and Efficient Quantum Communication,Connor Howe; Xinran Wang; Ali Anwar,,,qccc2023.txt
+3,2024,keynote,Quantum-centric Supercomputing,Vincent R. Pascuzzi,,,qccc2024.txt
+3,2024,paper,Hybrid Quantum Solvers in Production: how to succeed in the NISQ era?,Eneko Osaba; Esther Villar-Rodriguez; Aitor Gomez-Tejedor; Izaskun Oregi,,,qccc2024.txt
+3,2024,paper,Analysis of Reconfigurable Networked Microgrids QAOA under Realistic Noise,Betis Baheri; Bo Fang; Ang Li; Yan Li; Qiang Guan,,,qccc2024.txt
+3,2024,paper,Noise-Aware Distributed Quantum Approximate Optimization Algorithm on Near-term Quantum Hardware,Kuan-Cheng Chen; Chen-Yu Liu; Xiaotian Xu,,,qccc2024.txt
+3,2024,invited,Invited talk,Shigeru Yamashita,,,qccc2024.txt
+3,2024,paper,Parallel Quantum Local Search via Evolutionary Mechanism,Chen-Yu Liu; Kuan-Cheng Chen,,,qccc2024.txt
+3,2024,paper,Random Qubit Measurement to Optimize Variational Quantum Circuit Compilation Technique,Priyabrata Senapati; Vinooth Rao Kulkarni; Cheng Chang Lu; Shuai Xu; Qiang Guan; Vipin Chaudhary,,,qccc2024.txt
+3,2024,paper,ZOE: Memory Efficient High-performance Quantum Phase Estimation on GPUs,Boyuan Zhang; Fanjiang Ye; Bo Fang; Christopher Kang; Ang Li; Dingwen Tao,,,qccc2024.txt
+3,2024,paper,Approaches to Simultaneously Solving Variational Quantum Eigensolver Problems,Adam Hutchings; Eric Yarnot; Xinpeng Li; Qiang Guan; Ning Xie; Shuai Xu; Vipin Chaudhary,,,qccc2024.txt
+5,2026,invited,Exploring Hybrid CV-DV Quantum Computing Systems: A Computer Architect's Perspective,Huiyang Zhou,,,qccc2026.txt
+5,2026,paper,Real-Time Post-Decoding for Quantum Error Correction,Shipra Singh; Narges Alavisamani; Ramin Ayanzadeh,,,qccc2026.txt
+5,2026,paper,An Analysis of Speculative Window Decoders for Quantum Error Correction,Jocelyn Li; Margaret Martonosi,,,qccc2026.txt
+5,2026,paper,A Quantum-Classical Approach to Distributed Lattice Surgery via Heralded Punctures,Shuwen Kan; Chenxu Liu; Ying Mao; Samuel Stein,,,qccc2026.txt
+5,2026,paper,Synthesizing Compound Pulse Gadgets for Hamiltonian Simulation on Trapped-Ion Platforms,Ria Patel; Masoud Hakimi Heris; Yuan Liu; Frank Mueller,,,qccc2026.txt
+5,2026,paper,NWQRE: A Modular Quantum Resource Estimation Workflow for Fault-Tolerant Algorithms,Zhixin Song; Meng Wang; Muqing Zheng; Samuel Stein; Spencer H. Bryngelson; Johannes Muelmenstaedt; Xiangyu Li; Ang Li; Chenxu Liu,,,qccc2026.txt
+5,2026,paper,Diagonal-Aware SpMV and SpMSpM Kernels for GPU-Accelerated Hamiltonian Simulation,Yuchao Su; Frank Mueller,,,qccc2026.txt
+5,2026,paper,A Catalyzed Approach to Applying Fault Tolerant T^{1/2^k} Rotations to Surface Codes,Tanner Smith; Tamara Lehman; Ramin Ayanzadeh,,,qccc2026.txt
+5,2026,paper,Toward Compact Multiqubit Gates on Trapped Ions: A Hardware-Aware Pulse Synthesis,Masoud Hakimi Heris; Kevin J. Joven; Yuan Liu; Frank Mueller,,,qccc2026.txt

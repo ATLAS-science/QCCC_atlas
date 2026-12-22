@@ -1,0 +1,11 @@
+# QCCC 2023 (2nd QCCC), held with HPDC 2023
+# source: the ACM record (DOI 10.1145/3588983) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Efficient QAOA Optimization using Directed Restarts and Graph Lookup | Meng Wang {Meng Wang Dblpjdxghgfydd}; Bo Fang {Bo Fang Dblpigxdiiyc}; Ang Li {Ang Li Dblpddxciafyg}; Prashant J. Nair {Prashant J. Nair Dblpbfjxaahd}
+Quantum Noise Mitigation: Introducing the Robust Quantum Circuit Scheduler for Enhanced Fidelity and Throughput | Betis Baheri {Betis Baheri Dblpcgexfcbi}; Vipin Chaudhary {Vipin Chaudhary Dblpcxvipinchaudhary}; Ang Li {Ang Li Dblpddxciafyg}; Shuai Xu {Shuai Xu Dblpdcxifbc}; Bo Fang {Bo Fang Dblpigxdiiyc}; Qiang Guan {Qiang Guan Dblpcaxbcff}
+Quantum Reinforcement Learning for Quantum Architecture Search | Samuel Yen-Chi Chen {Samuel Yen-Chi Chen Dblpceexccge}
+Advancing Comprehension of Quantum Application Outputs: A Visualization Technique | Priyabrata Senapati {Priyabrata Senapati Dblpcghxffab}; Tushar M. Athawale {Tushar M. Athawale Dblpbdhxcbfg}; David Pugmire {David Pugmire Dblpabxdhd}; Qiang Guan {Qiang Guan Dblpcaxbcff}
+Pulse-Level Variational Quantum Algorithms for Molecular Energy Calculations using Quanlse | Ethan H. Hansen {Ethan H. Hansen Dblpdfdxghhg}; Xinpeng Li; Daniel T. Chen {Daniel T. Chen Dblpbcxfaiiyf}; Vinooth Kulkarni {Vinooth Kulkarni Dblpdfdxhaic}; Vipin Chaudhary {Vipin Chaudhary Dblpcxvipinchaudhary}; Qiang Guan {Qiang Guan Dblpcaxbcff}; Ji Liu; Shuai Xu {Shuai Xu Dblpdcxifbc}
+HQ-Sim: High-performance State Vector Simulation of Quantum Circuits on Heterogeneous HPC Systems | Boyuan Zhang {Boyuan Zhang Dblpbccxejdjyc}; Bo Fang {Bo Fang Dblpigxdiiyc}; Qiang Guan {Qiang Guan Dblpcaxbcff}; Ang Li {Ang Li Dblpddxciafyg}; Dingwen Tao {Dingwen Tao Dblpbgcxaiac}
+Robust and Efficient Quantum Communication | Connor Howe {Connor Howe Dblpdihxdcca}; Xinran Wang {Xinran Wang Dblpecxba}; Ali Anwar

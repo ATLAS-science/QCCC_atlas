@@ -21,10 +21,14 @@ info:
   - {id: name:cheng-chang-lu-dblpcdxdeei, dblp: "23/3448"}
   - {id: name:chenxu-liu-dblpcdixhibc, dblp: "238/7812"}
   - {id: name:christopher-kang-dblpbfixfdhj, dblp: "158/5379"}
+  - {id: name:connor-howe-dblpdihxdcca, dblp: "387/3220"}
+  - {id: name:daniel-t-chen-dblpbcxfaiiyf, dblp: "12/5088-5"}
+  - {id: name:david-pugmire-dblpabxdhd, dblp: "01/373"}
   - {id: name:dingwen-tao-dblpbgcxaiac, dblp: "162/0802"}
   - {id: name:elisha-siddiqui-matekole-dblpdcgxbaad, dblp: "326/1003"}
   - {id: name:eneko-osaba-dblpehxbabdi, dblp: "47/10138"}
   - {id: name:eric-yarnot-dblpdjbxibde, dblp: "391/8134"}
+  - {id: name:ethan-h-hansen-dblpdfdxghhg, dblp: "353/6776"}
   - {id: name:fanjiang-ye-dblpdicxgdhe, dblp: "382/6374"}
   - {id: name:huiyang-zhou-dblpjbxdbbb, dblp: "91/3111"}
   - {id: name:izaskun-oregi-dblpcacxicei, dblp: "202/8248"}
@@ -38,12 +42,14 @@ info:
   - {id: name:muqing-zheng-dblpchgxhfhi, dblp: "276/7578"}
   - {id: name:narges-alavisamani-dblpddcxbccf, dblp: "332/1225"}
   - {id: name:nathan-wiebe-dblpcaxgbgi, dblp: "20/6168"}
+  - {id: name:prashant-j-nair-dblpbfjxaahd, dblp: "159/0073"}
   - {id: name:priyabrata-senapati-dblpcghxffab, dblp: "267/5501"}
   - {id: name:qiang-guan-dblpcaxbcff, dblp: "20/1255"}
   - {id: name:r-tohid-dblpbhexebhj, dblp: "174/4179"}
   - {id: name:ramin-ayanzadeh-dblpahxjggh, dblp: "07/9667"}
   - {id: name:ria-patel-dblpdcaxibjc, dblp: "320/8192"}
   - {id: name:samuel-stein-dblpchexhghf, dblp: "274/7675"}
+  - {id: name:samuel-yen-chi-chen-dblpceexccge, dblp: "244/2264"}
   - {id: name:shigeru-yamashita-dblpiexihi, dblp: "84/878"}
   - {id: name:shipra-singh-dblpbibxahje, dblp: "181/0794"}
   - {id: name:shuai-xu-dblpdcxifbc, dblp: "32/8512"}
@@ -51,11 +57,13 @@ info:
   - {id: name:spencer-h-bryngelson-dblpcfgxifgf, dblp: "256/8565"}
   - {id: name:tamara-lehman-dblpbjbxhhjc, dblp: "191/7792"}
   - {id: name:tanner-smith-dblpeejxifid, dblp: "449/8583"}
+  - {id: name:tushar-m-athawale-dblpbdhxcbfg, dblp: "137/2156"}
   - {id: name:vincent-r-pascuzzi-dblpcijxbheh, dblp: "289/1747"}
-  - {id: name:vinooth-rao-kulkarni-dblpdfdxhaic, dblp: "353/7082"}
+  - {id: name:vinooth-kulkarni-dblpdfdxhaic, dblp: "353/7082"}
   - {id: name:vipin-chaudhary-dblpcxvipinchaudhary, dblp: "c/VipinChaudhary"}
   - {id: name:xiaotian-xu-dblpiixedia, dblp: "88/4380"}
   - {id: name:xin-liang-dblpdbxhehf, dblp: "31/7475"}
+  - {id: name:xinran-wang-dblpecxba, dblp: "42/10"}
   - {id: name:yao-lung-l-fang-dblpcaexafhd, dblp: "204/0573"}
   - {id: name:ying-mao-dblpeaxbidhyb, dblp: "40/1837-1"}
   - {id: name:yuchao-su-dblpccexbijayb, dblp: "224/1890-1"}
