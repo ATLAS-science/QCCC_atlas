@@ -10,12 +10,12 @@ intro: >-
   a workshop on quantum and ordinary computers that solve one problem together. It began in 2022 with IPDPS, met in 2024 with ICS in Kyoto, and in 2025 and 2026 with ISCA.
   It met with bigger conferences, but it has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
-  The papers of 2022 come from dblp, which gives every author an id of their own; those of 2026 come from the programme of the workshop.
+  The papers of 2022 come from dblp, which gives every author an id of their own; those of 2024 and 2026 come from the programmes of the workshop.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the second workshop (2023; its place is not known yet), the talks of 2024 and 2025, the sessions and session chairs.
+  Not complete yet: the second workshop (2023; its place is not known yet), the talks of 2025, the sessions and session chairs.
 talks_note: >-
   Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
   with the box “talks, panels and session chairs”.

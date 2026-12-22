@@ -5,6 +5,15 @@ edition,year,kind,title,people,session,programme
 1,2022,paper,SQCC: Smart Quantum Circuit Cutting,Betis Baheri; Qiang Guan; Shuai Xu; Vipin Chaudhary,,qccc2022.txt
 1,2022,paper,Improving Variational Quantum Algorithms performance through Weighted Quantum Ensembles,Samuel Stein; Nathan Wiebe; James Ang; Ang Li,,qccc2022.txt
 1,2022,paper,Benchmarking Quantum Processor Performance through Quantum Distance Metrics Over An Algorithm Suite,Samuel Stein; Nathan Wiebe; James Ang; Ang Li,,qccc2022.txt
+2,2024,keynote,Quantum-centric Supercomputing,Vincent R. Pascuzzi,,qccc2024.txt
+2,2024,paper,Hybrid Quantum Solvers in Production: how to succeed in the NISQ era?,Eneko Osaba; Esther Villar-Rodriguez; Aitor Gomez-Tejedor; Izaskun Oregi,,qccc2024.txt
+2,2024,paper,Analysis of Reconfigurable Networked Microgrids QAOA under Realistic Noise,Betis Baheri; Bo Fang; Ang Li; Yan Li; Qiang Guan,,qccc2024.txt
+2,2024,paper,Noise-Aware Distributed Quantum Approximate Optimization Algorithm on Near-term Quantum Hardware,Kuan-Cheng Chen; Chen-Yu Liu; Xiaotian Xu,,qccc2024.txt
+2,2024,invited,Invited talk,Shigeru Yamashita,,qccc2024.txt
+2,2024,paper,Parallel Quantum Local Search via Evolutionary Mechanism,Chen-Yu Liu; Kuan-Cheng Chen,,qccc2024.txt
+2,2024,paper,Random Qubit Measurement to Optimize Variational Quantum Circuit Compilation Technique,Priyabrata Senapati; Vinooth Rao Kulkarni; Cheng Chang Lu; Shuai Xu; Qiang Guan; Vipin Chaudhary,,qccc2024.txt
+2,2024,paper,ZOE: Memory Efficient High-performance Quantum Phase Estimation on GPUs,Boyuan Zhang; Fanjiang Ye; Bo Fang; Christopher Kang; Ang Li; Dingwen Tao,,qccc2024.txt
+2,2024,paper,Approaches to Simultaneously Solving Variational Quantum Eigensolver Problems,Adam Hutchings; Eric Yarnot; Xinpeng Li; Qiang Guan; Ning Xie; Shuai Xu; Vipin Chaudhary,,qccc2024.txt
 4,2026,invited,Exploring Hybrid CV-DV Quantum Computing Systems: A Computer Architect's Perspective,Huiyang Zhou,,qccc2026.txt
 4,2026,paper,Real-Time Post-Decoding for Quantum Error Correction,Shipra Singh; Narges Alavisamani; Ramin Ayanzadeh,,qccc2026.txt
 4,2026,paper,An Analysis of Speculative Window Decoders for Quantum Error Correction,Jocelyn Li; Margaret Martonosi,,qccc2026.txt

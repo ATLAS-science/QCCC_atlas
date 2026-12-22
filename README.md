@@ -36,7 +36,7 @@ current build are in [`data/stats.json`](data/stats.json).
   The papers of 2026 (extended abstracts) come from the programme of the workshop.
 - **Talks** (keynotes, tutorials, panels) and some papers come from the programme pages of
   the workshop and of its host. They are shown with a label and counted apart from the papers.
-- **Not complete yet**: the second workshop (2023; its place is not known yet), the talks of 2024 and 2025, the sessions and session chairs.
+- **Not complete yet**: the second workshop (2023; its place is not known yet), the talks of 2025, the sessions and session chairs.
 
 ## Files
 
