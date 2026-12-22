@@ -1,6 +1,6 @@
 # QCCC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/QCCC_atlas/**
+**Open the atlas: https://atlas-science.github.io/QCCC_atlas/**
 
 A map of the people of **QCCC, the International Workshop on Quantum Classical Cooperative Computing**: a workshop on quantum and ordinary computers that solve one problem together.
 

@@ -3,8 +3,8 @@ id: qccc
 short: "QCCC"
 name: "International Workshop on Quantum Classical Cooperative Computing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/QCCC_atlas
-site: https://zebozebo702.github.io/QCCC_atlas/
+repo: https://github.com/ATLAS-science/QCCC_atlas
+site: https://atlas-science.github.io/QCCC_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at QCCC, the International Workshop on Quantum Classical Cooperative Computing:
   a workshop on quantum and ordinary computers that solve one problem together. It began in 2022 with IPDPS, met in 2024 with ICS in Kyoto, and in 2025 and 2026 with ISCA.
