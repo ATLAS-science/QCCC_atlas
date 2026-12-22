@@ -1,6 +1,7 @@
 # One row per edition of QCCC. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
 n	year	own_number	host	dates	place	web
 1	2022	1	ipdps	May 30, 2022	online (planned in Lyon, France)	https://uuudown.github.io/qccc
-2	2024	3	ics	June 4, 2024	Kyoto, Japan	https://ics2024.github.io/workshop.html
-3	2025	4	isca	June 21, 2025	Tokyo, Japan	https://easychair.org/cfp/qccc-25
-4	2026	5	isca	June 27, 2026	Raleigh, NC, USA	https://qcccadmin.github.io/qccc/
+2	2023	2	hpdc	June 2023	Orlando, FL, USA	https://dl.acm.org/doi/proceedings/10.1145/3588983
+3	2024	3	ics	June 4, 2024	Kyoto, Japan	https://ics2024.github.io/workshop.html
+4	2025	4	isca	June 21, 2025	Tokyo, Japan	https://easychair.org/cfp/qccc-25
+5	2026	5	isca	June 27, 2026	Raleigh, NC, USA	https://qcccadmin.github.io/qccc/

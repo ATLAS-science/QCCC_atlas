@@ -26,8 +26,9 @@ from atlas_lib import name_key  # noqa: E402
 MARK = "# dblp ids, written by tools/import_items.py (do not edit by hand below this line)"
 HOSTS = {"ics": "ICS (ACM International Conference on Supercomputing)",
          "isca": "ISCA (International Symposium on Computer Architecture)",
-         "ipdps": "IPDPS (IEEE International Parallel and Distributed Processing Symposium)"}
-SHOW = {"ics": "ICS", "isca": "ISCA", "ipdps": "IPDPS"}
+         "ipdps": "IPDPS (IEEE International Parallel and Distributed Processing Symposium)",
+         "hpdc": "HPDC (ACM International Symposium on High-Performance Parallel and Distributed Computing)"}
+SHOW = {"ics": "ICS", "isca": "ISCA", "ipdps": "IPDPS", "hpdc": "HPDC"}
 ROLE = re.compile(r"\s*\[([a-z ]+)\]$")
 PREFIX = {"paper": "", "keynote": "@keynote ", "invited": "@invited ", "panel": "@panel ", "talk": "@talk ", "session": "@session "}
 
